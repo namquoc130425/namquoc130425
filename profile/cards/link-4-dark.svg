@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="still" width="296" height="98" viewBox="0 0 296 98" role="img" aria-labelledby="label">
+<title id="label">Email</title>
+<style>
+@font-face{font-family:'JetBrains Mono';src:url(data:font/woff2;base64,d09GMgABAAAAAAQ8ABAAAAAACBwAAAPfAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbHhyBBgZgP1NUQVRMAEwRCAqEQINaCxYAATYCJAMoBCAFhCgHIAwHG4oGyC4DbGOC9tRCmIlmNmcGucaXcStOan70o8H/l8733LeSJ159jgJAVKW12wBzRVgBYk94335tjnQJ1UFVdr/aHlqyNqvQyHg2zSQe8XigH3Pvb5g0ryKaxCrezCNHE0sbZEKzppFM1kSJHHHiMZZt3OXyTE8mDOc3AZiYpvwvLPv/752++0eFBdQWL8uwE81tQ8cYFI0FFOj3ANs4Fs8BkqaRZW7NSbF8BCsfGfdQGGsMH756EwRkAACGIRwiJIEQ4CmuOLUfH5oCPwHAfwACPI31FaKMz9gnzIRQClP/6UEEb8IiOg+Ee9iYFZ1B9L7F6RAKCAECjKISCBD5EAkMIVzPNLziYYVoOsMR2NDwLxNsni0CuqXeGqkitAYGSURSbK3rMADnjTGiidQP7k9oKo02v3yIVbQnUFqIZr4nxAwoz+ZuycwHphwQ3VeMiAU4hCkHAAEGoFBf0EVsMAAMcEDMIXBFGgMfP8HogFAYaQCkJ6Xf0k/vYhMgneA/xQB4AGKQBPaDi1AYxABA2H8CKzEZZZSIfHblvMIZUZhJBjR4QOxDehhR6Tve1wrnPaRhuU/Ey1dLvQ2MfwqjAZx+RoicV6ZFZJrluxIlQepMlE8UVnfh9OsXa0eTGvEufcjHDiRNCnlK7+PgnthvvqkXXUf/2INEDjJwknrYHOeEojWXpsUudXauLHuG1NvIn3M7H3EJ/0eWIWh+dW54RJ5bOqysMed+7qOjqn/qcHaROnR6UxEio5oP6ymcaBhoKOm8X5BZueoS6LN6Q+9pxP1TsNM5mFfQreL5NawsXb/UPgqNNUN7on9bSqrWqN2h2c0JttRUq9eke9vp2lHa1oQinDx+hEcSi6TagWDme210Qfy9suxzy+CAv/Ke/w3d0DwyL3djxajC1bjd6PhjeVU6OaoRrS9FtcvMFWmlV2Qe32KpFZCoSAAkSOagbwzoA6y6yzo3EWANg3n7tp8aFTb0NSfqPgFPv25P0/9+/D2Y+smoS0ACA0Dwl+3BEYWRPOqAkJC3wRYKrECT6DikQOMvnYGXAuB1nJkuJCJmcxgQMY9DQRI47Q2EoqrjQiOLfUJHU7PrA10YUtRAQYLKauYIMihLEJIFIZv0/zYHD/RlMRCmfgyhU3CGCXiKAMMsgUIiYwYImA4uQmHyDLOYLMV2NKPI4CmVT1FdNdVVR523e5rpqkNjHEwYJKLSEa7DhiyO5Z0sti3uAhFUV+3qKq1/B0IFUZv05rKoBBwGtRHAyCyuyVFZ5FiMzdOgllomUdTkAKrEuEzBUGpCu6Wre/I5RLb/qQAi/XhI/xhcAwAAAA==) format('woff2');font-weight:500}
+text{font-family:'JetBrains Mono',monospace;font-variant-ligatures:none}
+@media (prefers-reduced-motion:no-preference){
+.pop,.flip,.drop,.rise,.light,.run,.draw{transform-box:fill-box;transform-origin:center;animation:pop 12s ease-out infinite both}
+.flip{animation-name:flip}.drop{animation-name:drop}.rise{animation-name:rise}
+.light{animation-name:light}.run{animation-name:run}.draw{animation-name:draw;transform-origin:top}
+@keyframes pop{0%,99%,100%{opacity:0;transform:scale(.25)}2%{opacity:1;transform:scale(1.09)}3%,94%{opacity:1;transform:scale(1)}}
+@keyframes flip{0%,99%,100%{opacity:0;transform:perspective(450px) rotateY(90deg)}4%,95%{opacity:1;transform:perspective(450px) rotateY(0deg)}}
+@keyframes drop{0%,99%,100%{opacity:0;transform:translateY(-24px)}2%{opacity:1;transform:translateY(2px)}3%,94%{opacity:1;transform:none}}
+@keyframes rise{0%,99%,100%{opacity:0;transform:translateY(8px)}4%,94%{opacity:1;transform:none}}
+@keyframes light{0%,98%,100%{opacity:0;transform:scale(.3)}2%,93%{opacity:1;transform:scale(1)}13%,19%{fill:#FF5A5E}16%{fill:#FFD4CE}}
+@keyframes run{0%,85%,100%{opacity:0;transform:scale(.4)}1.5%{opacity:1;transform:scale(1.12);fill:#FBF3EC}4%,81%{opacity:1;transform:scale(1);fill:#FF5A5E}}
+@keyframes draw{0%,98%,100%{transform:scaleY(0)}8%,94%{transform:scaleY(1)}}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+#still:target *{animation:none!important}
+</style>
+<rect x="1" y="1" width="294" height="96" rx="24" fill="#140A0B" stroke="#2E1A1C" stroke-width="2"/>
+<g class="flip" style="animation-delay:80ms"><g transform="translate(82 30) scale(1.5833333333333333)"><path d="M2 4h20v16H2z M2 5l10 8 10-8" stroke="#FF5A5E" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/></g></g><g class="rise" style="animation-delay:300ms"><text x="139" y="58" font-size="25" fill="#FBF3EC" text-anchor="start" font-weight="bold">Email</text></g>
+</svg>

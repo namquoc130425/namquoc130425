@@ -1,0 +1,96 @@
+{
+  "username": "namquoc130425",
+  "name": "NamQuoc",
+  "role": "Java Backend Developer",
+  "location": "Ho Chi Minh City, Vietnam",
+  "photo": {
+    "zoom": 2.84,
+    "centerX": 0.506,
+    "centerY": 0.336,
+    "backgroundTolerance": 29
+  },
+  "about": [
+    {
+      "message": "feat: build Spring Boot checkout and payments",
+      "date": "today"
+    },
+    {
+      "message": "learn: explore React and TypeScript",
+      "date": "this week"
+    },
+    {
+      "message": "ship: add AI Taster and CarShowRoom to my portfolio",
+      "date": "Nov 2026"
+    },
+    {
+      "message": "init: create my first HTML repo on GitHub",
+      "date": "Aug 2025"
+    }
+  ],
+  "stack": [
+    "Java",
+    "Spring Boot",
+    "JWT",
+    "Maven",
+    "PostgreSQL",
+    "MySQL",
+    "Redis",
+    "Kafka",
+    "Stripe",
+    "Qdrant",
+    "Docker",
+    "Git",
+    "Postman",
+    "JUnit",
+    "React",
+    "TypeScript"
+  ],
+  "projects": [
+    {
+      "name": "AITaster_BE",
+      "url": "https://github.com/namquoc130425/AITaster_BE",
+      "description": "Draft job posts with Gemini and match skills for an AI marketplace.",
+      "language": "Java",
+      "tags": [
+        "Spring Boot",
+        "Qdrant"
+      ]
+    },
+    {
+      "name": "CarShowRoom",
+      "url": "https://github.com/TruongThien197/CarShowRoom",
+      "description": "Manage auto parts, service bookings and refunds from an admin dashboard.",
+      "language": "Java",
+      "tags": [
+        "Thymeleaf",
+        "SQL Server"
+      ]
+    },
+    {
+      "name": "Spring-Boot-Microservices",
+      "url": "https://github.com/namquoc130425/Spring-Boot-Microservices",
+      "description": "A hands-on lab for building and testing distributed Java services.",
+      "language": "Java",
+      "tags": [
+        "Spring Boot",
+        "Microservices"
+      ]
+    },
+    {
+      "name": "Portfolio",
+      "url": "https://github.com/namquoc130425/Portfolio",
+      "description": "Explore my backend projects through a scroll-driven 3D portfolio.",
+      "language": "TypeScript",
+      "tags": [
+        "React",
+        "Three.js"
+      ]
+    }
+  ],
+  "links": {
+    "Instagram": "https://instagram.com/nwm_ng",
+    "GitHub": "https://github.com/namquoc130425",
+    "LinkedIn": "https://www.linkedin.com/in/nam-nguy%E1%BB%85n-2162093a8/",
+    "Email": "mailto:namquoc725@gmail.com"
+  }
+}

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="still" width="296" height="98" viewBox="0 0 296 98" role="img" aria-labelledby="label">
+<title id="label">LinkedIn</title>
+<style>
+@font-face{font-family:'JetBrains Mono';src:url(data:font/woff2;base64,d09GMgABAAAAAAP8ABAAAAAAB/wAAAOhAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiQbHhxsBmA/U1RBVEwAXBEICoQggzsLGAABNgIkAywEIAWEKAcgDAcbbQbIngU5GW8q8UBrB6KIbDWcf9Fq8fD/c/+2z01e+l9SQHKMrAhs1/hRUzUEwjApsh334Yf95TsxTTh7oj40ISS7gYnsLnFpy39YgP4vyy/8/987/fdvDbgeWMfLMo7GtB62Bs1J0VhAEWwcE8ekNNAxqczChrELXuCKAq0BIdSFyMolq5d6C8OaOz+/HIRyaAEdwolKseerju7qo0CuO9ba1XkKEA8ik37K54G0axfRB35HT7QRIN8slBSKgqBBQMoNNXnaHK8jcele2ggsGR3buWImSNTZsmHi4tkAPrEIlTU2/6AvGKP7A+uN378HaWj6Cf3xxGaBhM6QGHxGFw4gfSwcOttCsNoJnXFlQor2AIEEUYvXxGekjQAJGTrjCHTGtRBoq0FSWCRfBxSOakGRaVfYX3jHhR2btmwU7NOFaKEdqEBXoMQLvI3uQGcAQkhSCyG3EKJ10a1tz7Js07V1FVWtjDbKvJLwVX6cXfe+C9at76uJb42s1keVl1GOuvmzfuLrYN36qhz/gptf9lBTFXV/C1qXFcmin/eSfPNNHevWd+X4N2yoosrKaJNmxakq+jduEq8vhU01fHZbKrP5XOnIvY9Mw8fVfh+6+cHunQs9F5pfBBORPxGDSW249TV76KaNnWRyWXpRbgoSzL7x8uhPOBqIzMpvFdEw5jR6NvrU7b2LnY29g1H1OXs93qaZs7PGNcamtLlt+p9tnNVabkt4n2yfpY9I5l0oDU8bGB+XMjkmPmVa8D+rdj+37u/u8PaqVdVPxNyup79cPm31qs/Ys/92/cLaofihkNXUZTkZpS1IDUW0+tZc7uPYOua76sVIxaJavaiIXIRiKD4KZXsylgerQBqdtY0OCaTx+aitdzs0tZv6f0OW/Q0/f7W7Hi3/08ff45q/yeezRhQSCH4vzt/q4JuuNRBsX5U2qpXQCiRTKFkCVZuXA78LVPGO484UAuzVMgmVezKR1/GBvzIURrpCSVtvosxkTHnejWp6qhQVhrOlBK0NhFBjukI7pvy17YmxGo3UgpKjTwsCqk2BDu1Q/UhVOqC6IPrk6tAnVY8WKEqvAjQKzTocKnGPDhJ9mIKLjYuTM2meOLlSxS0Hpb116Udo0TPBqODSivw0NMawngsEFFwcnlmhvAIdBSxlLtYTBTAd2qb2S9GvD4LWM2gxA0SfPoxesezsuqCd7+vXyqYNjWTfoF771b1GHLZ8LXEBIf6daNn5QwAA) format('woff2');font-weight:500}
+text{font-family:'JetBrains Mono',monospace;font-variant-ligatures:none}
+@media (prefers-reduced-motion:no-preference){
+.pop,.flip,.drop,.rise,.light,.run,.draw{transform-box:fill-box;transform-origin:center;animation:pop 12s ease-out infinite both}
+.flip{animation-name:flip}.drop{animation-name:drop}.rise{animation-name:rise}
+.light{animation-name:light}.run{animation-name:run}.draw{animation-name:draw;transform-origin:top}
+@keyframes pop{0%,99%,100%{opacity:0;transform:scale(.25)}2%{opacity:1;transform:scale(1.09)}3%,94%{opacity:1;transform:scale(1)}}
+@keyframes flip{0%,99%,100%{opacity:0;transform:perspective(450px) rotateY(90deg)}4%,95%{opacity:1;transform:perspective(450px) rotateY(0deg)}}
+@keyframes drop{0%,99%,100%{opacity:0;transform:translateY(-24px)}2%{opacity:1;transform:translateY(2px)}3%,94%{opacity:1;transform:none}}
+@keyframes rise{0%,99%,100%{opacity:0;transform:translateY(8px)}4%,94%{opacity:1;transform:none}}
+@keyframes light{0%,98%,100%{opacity:0;transform:scale(.3)}2%,93%{opacity:1;transform:scale(1)}13%,19%{fill:#E1141A}16%{fill:#FF8E83}}
+@keyframes run{0%,85%,100%{opacity:0;transform:scale(.4)}1.5%{opacity:1;transform:scale(1.12);fill:#1E0B0C}4%,81%{opacity:1;transform:scale(1);fill:#E1141A}}
+@keyframes draw{0%,98%,100%{transform:scaleY(0)}8%,94%{transform:scaleY(1)}}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+#still:target *{animation:none!important}
+</style>
+<rect x="1" y="1" width="294" height="96" rx="24" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="2"/>
+<g class="flip" style="animation-delay:80ms"><g transform="translate(60 30) scale(1.5833333333333333)"><path d="M2 2h20v20H2z M6.5 10v8m0-12v.4M11 10v8m0-4a3.3 3.3 0 0 1 6.6 0v4" stroke="#E1141A" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/></g></g><g class="rise" style="animation-delay:300ms"><text x="117" y="58" font-size="25" fill="#1E0B0C" text-anchor="start" font-weight="bold">LinkedIn</text></g>
+</svg>
