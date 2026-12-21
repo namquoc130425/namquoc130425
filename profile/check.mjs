@@ -38,7 +38,14 @@ for (const file of files) {
     samples++
   }
 }
-assert.ok([0,6].includes(samples))
+// Offline previews may use the fixture. Automated refreshes must never publish it.
+if (process.env.GITHUB_ACTIONS === 'true') {
+  assert.equal(samples, 0, 'Refusing to publish sample metrics. Check the GitHub fetch step.')
+} else {
+  assert.ok([0,6].includes(samples), 'Sample metrics must cover all three cards in both themes.')
+}
+const sampleAlts = md.match(/<img [^>]*alt="Sample data · /g) ?? []
+assert.equal(sampleAlts.length, samples / 2, 'README and SVG sample labels disagree.')
 assert.deepEqual(proportions({}),[])
 for(const languages of [{a:1,b:1,c:1},{a:30,b:1,c:7,d:9,e:5,f:4,g:2}]){
   const shares=proportions(languages)
