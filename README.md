@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="profile/cards/streak-dark.svg#still"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="profile/cards/streak-light.svg#still"><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="185 contributions (Dec 2025 – Dec 2026) · 1 current streak (Dec 21 – Dec 21) · 6 longest streak (May 30 – Jun 4)"></picture>
+<picture><source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="profile/cards/streak-dark.svg#still"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="profile/cards/streak-light.svg#still"><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="185 contributions (Dec 2025 – Dec 2026) · 0 current streak (No active days) · 6 longest streak (May 30 – Jun 4)"></picture>
 </p>
 
 <p align="center">
